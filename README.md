@@ -2,6 +2,8 @@
 
 **Full-Stack & AI Application Developer** — building LLM agents, self-hosted tools, native utilities, and interactive 3D web experiences.
 
+🌐 **[alanwhy.github.io](https://alanwhy.github.io/)** — 个人主页、在线项目展示与前端 / WebGIS 技术手记
+
 ---
 
 ## Featured Projects
@@ -24,6 +26,10 @@
 
 ### ✨ 3D & Interactive Graphics
 
+- **[mujian](https://github.com/alanwhy/mujian)** · `Blender` `Three.js` `WebGL` · [Live Demo ↗](https://alanwhy.github.io/mujian/)  
+  「木间」三维住宅设计展示，支持 15 个室内写实效果图与全屋 Three.js 交互漫游、收纳/窗位标注与灯光切换。
+- **[avengers5-earth-collision](https://github.com/alanwhy/avengers5-earth-collision)** · `Three.js` `GLSL` `WebGL` · [Live Demo ↗](https://alanwhy.github.io/avengers5-earth-collision/)  
+  《复仇者联盟5：毁灭之日》多元宇宙双地球对撞视觉实验，自定义 GLSL 地壳裂变着色器、瑞利大气散射与程序化 IMAX 声场。
 - **[face-3d](https://github.com/alanwhy/face-3d)** · `TypeScript` `MediaPipe` `Three.js`  
   `KINETIC//01` —— 纯浏览器本地运行的 3D 人体、面部（478 点）与双手实时追踪可视化实验，支持镜像映射、独立消隐与性能自适应降级。
 - **[christmas-tree](https://github.com/alanwhy/christmas-tree)** · `Three.js` `WebGL` · [Live Demo ↗](https://alanwhy.github.io/christmas-tree/)  
@@ -42,6 +48,6 @@
 
 ---
 
-## Writing
+## Writing & Site
 
-- **[blog](https://github.com/alanwhy/blog)** — 长期技术笔记与踩坑沉淀（GIS / WebGL / 前端工程 / Linux / Git）
+- **[前端与 WebGIS 手记](https://alanwhy.github.io/)**（[alanwhy.github.io](https://github.com/alanwhy/alanwhy.github.io)）— 个人主页、在线项目与 265 篇技术笔记沉淀（GIS / WebGL / 前端工程 / Linux / Git）
